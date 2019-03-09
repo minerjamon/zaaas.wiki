@@ -8,7 +8,7 @@ Get it out in the first week of April
 * Run one Google Ads iterations from Mar 11 to Mar 22
 * Run one Google Ads iterations from Mar 18 to Mar 29
 * Run one Google Ads iterations from Mar 25 to Apr 5
-* Find 10 users to willing to try out email job listing feature
+* Find [10 users](https://github.com/minerjamon/zaaas/wiki/V1-10-users) to willing to try out email job listing feature
 * Assign each of the 10 users a dedicated rep, who physically talk to users every day on job listing quality and loop feedbacks back for next day listing optimization
  
 # Started works

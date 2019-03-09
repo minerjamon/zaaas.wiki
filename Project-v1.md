@@ -1,0 +1,1 @@
+Oh! You can't do simple Kanban.

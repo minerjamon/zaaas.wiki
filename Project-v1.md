@@ -2,7 +2,7 @@ This is a simple Kanban. Manually edit the page and move the tasks to the corres
 # V1 Goal
 Get it out in the first week of April
 * Run 3 more Google Ads iterations to identify best conversion messaging. Each Google ads campaign needs a corresponding landing page
-* Text-based email product to validate job listing optimization
+* Text-based email product, spec [link here](https://someline.com/), to validate job listing optimization
 
 # Planned works
 * Run one Google Ads iterations from Mar 11 to Mar 22
